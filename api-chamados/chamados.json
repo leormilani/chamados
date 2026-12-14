@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Erro de login no sistema",
+    "prioridade": "alta",
+    "slaHoras": 4,
+    "status": "aberto"
+  },
+  {
+    "id": 2,
+    "titulo": "Atualização de dados cadastrais",
+    "prioridade": "baixa",
+    "slaHoras": 48,
+    "status": "em_andamento"
+  }
+]
